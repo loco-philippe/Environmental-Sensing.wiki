@@ -7,12 +7,12 @@ For example, csv file, log, measurement are indexed lists.
 
 *Note : indexed values and index values can be every kind of object (not only textual or numerical)*.
 
-<img src="./ilist_ilist.png" width="500">
+<img src="https://loco-philippe.github.io/ES/ilist_ilist.png" width="500">
 
 In the example below, the set of data is scores of students and the properties are the name,
  the age and the subject.
 
-<img src="./ilist_example.png" width="500">
+<img src="https://loco-philippe.github.io/ES/ilist_example.png" width="500">
 
 The Ilist Object has many properties and can be converted into a matrix (e.g. Xarray
 object to perform statistical processing) or into several formats (e.g. json, csv, bytes).
@@ -48,5 +48,5 @@ The Ilist data model includes two levels :
 - external level (user data)
 - internal level (key data)
 
-<img src="./ilist_data_structure.png" width="500">
+<img src="https://loco-philippe.github.io/ES/ilist_data_structure.png" width="500">
 
