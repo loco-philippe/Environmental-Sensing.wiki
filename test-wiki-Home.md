@@ -52,4 +52,4 @@ The Ilist data model includes two levels :
 
 # Example
 
-<img src="https://loco-philippe.github.io/Validation/irve/test_IRVE-simple.html" >
+[test IRVE](https://loco-philippe.github.io/Validation/irve/test_IRVE-simple.html)
