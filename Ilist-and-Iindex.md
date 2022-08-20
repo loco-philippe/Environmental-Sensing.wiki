@@ -7,8 +7,7 @@ For example, csv file, log, measurement are indexed lists.
 
 *Note : indexed values and index values can be every kind of object (not only textual or numerical)*.
 
-<img src="
-![image](https://loco-philippe.github.io/ES/ilist_ilist.png" width="500">
+<img src="https://loco-philippe.github.io/ES/ilist_ilist.png" width="500">
 
 In the example below, the set of data is scores of students and the properties are the name,
  the age and the subject.
