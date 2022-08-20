@@ -111,8 +111,8 @@ The process to transform an Ilist in a matrix is as follow :
 
 <img src="https://loco-philippe.github.io/ES/ilist_process.png" width="800">
 
-When the Ilist is full, it can then be transformed into a matrix with one dimension
- for each primary index.
+When the Ilist is full, it can then be transformed into a matrix with one dimension for each primary index.
+
 ---
 # Aggregation process
 
