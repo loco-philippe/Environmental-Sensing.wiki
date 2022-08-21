@@ -61,7 +61,7 @@ The proposed data structure is based on existing standards that it complements
 by ensuring convergence:    
 
 <img src="
-![standard](https://loco-philippe.github.io/ES/ES/standard.png" width="800">
+![standard](https://loco-philippe.github.io/ES/standard.png" width="800">
 
 ## Observation
 
@@ -117,7 +117,7 @@ An Observation can represent both a single measurement and a large historical da
 
 ## Index
 
-<img src="./ES/index.png" width="800">
+<img src="https://loco-philippe.github.io/ES/index.png" width="800">
 
 In the usual tabular representations (like Excel or csv) there is one row for each Result
 and a lot of columns for Datation, Location and Property.
@@ -130,7 +130,7 @@ processing. Thus, the Result object is made up of its own attributes as well as
 
 ## Dimension
 
-<img src="./ES/dimension.png" width="800">
+<img src="https://loco-philippe.github.io/ES/dimension.png" width="800">
 
 A result is associated with a property, a location and a date. The Result Object 
 is therefore indexed with three axes (dimension = 3). But there are two cases 
@@ -173,7 +173,7 @@ Some operations are available for Observation objects
     - Extend function : The axes are added (e.g. template Observation)
     - Append function : An Observation is included as a Result value (e.g. tree structure)
 
-<img src="./ES/extension.png" width="800">
+<img src="https://loco-philippe.github.io/ES/extension.png" width="800">
 
 - for one Observation :
     
@@ -181,7 +181,7 @@ Some operations are available for Observation objects
     - Find function : selecting some data 
     - Full function : add empty Result value to complete an Observation
 
-<img src="./ES/extraction.png" width="800">
+<img src="https://loco-philippe.github.io/ES/extraction.png" width="800">
 
 These operations make it possible to cut, group, restructure and classify the 
 Observations.
@@ -221,7 +221,7 @@ Two formats are defined :
 - CBOR format with optimization to insure low payload,
 - internal optimized format for the most simple usages.
 
-<img src="./ES/binary.png" width="800">
+<img src="https://loco-philippe.github.io/ES/binary.png" width="800">
 
 The diagram above shows the structure of the payload.
 
@@ -233,7 +233,7 @@ target="_blank">Environmental Sensing Service</a>.*
 To obtain low payload, a specific process can be used (see below). It allows data
  to be sent in two stages: first send metadata, second (in operation use) send data.
  
-<img src="./ES/sensor.png" width="800">
+<img src="https://loco-philippe.github.io/ES/sensor.png" width="800">
 
  
 ## Bluetooth mapping
@@ -244,7 +244,7 @@ Thus, Bluetooth data is automatically converted into Observation data.
  
 The diagram below shows the mapping of the two structures.
 
-<img src="./ES/bluetooth.png" width="800">
+<img src="https://loco-philippe.github.io/ES/bluetooth.png" width="800">
 
 ## Xarray mapping
 
@@ -259,7 +259,7 @@ dimension (1, 2 or 3).
 
 The diagram below shows the mapping of the two structures.
 
-<img src="./ES/xarray.png" width="800">
+<img src="https://loco-philippe.github.io/ES/xarray.png" width="800">
 
 # Getting Started
 
@@ -272,7 +272,7 @@ stored in Github</a> and can be replayed.
 ## First Observation
 
 This chapter explain you 
-<a href="./Example/first_observation.html" target="_blank">(see the page here)</a> :
+<a href="https://loco-philippe.github.io/Example/first_observation.html" target="_blank">(see the page here)</a> :
     
 - how to create a simple and more complex Observation Object
 - the different view of the data
@@ -283,7 +283,7 @@ This chapter explain you
 A sensor sends data to a server with a specific protocol. The server stores and processes the data.
 The sensor how use TCP/IP sends the data with ObsJSON format (see above).
 This chapter introduces you to the to binary interface and explain you:
-<a href="./Example/sensor_observation.html" target="_blank">(see the page here)</a> :
+<a href="https://loco-philippe.github.io/Example/sensor_observation.html" target="_blank">(see the page here)</a> :
     
 - how to encode and decode binary data
 - the processes to obtain low data as explain in the "Binary interface" chapter
@@ -296,7 +296,7 @@ In this example, we show you Observations with differents dimensions (1 to 3).
 
 We also present how Result values without index can be loaded with the 'order' parameter.
 
-<a href="./Example/dimension.html" target="_blank">(see the page here)</a> :
+<a href="https://loco-philippe.github.io/Example/dimension.html" target="_blank">(see the page here)</a> :
     
 ## Observation management
 
