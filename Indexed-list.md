@@ -15,8 +15,10 @@ In the example below, the set of data is scores of students and the properties a
 
 <img src="https://loco-philippe.github.io/ES/ilist_example.png" width="500">
 
-The Ilist Object has many properties and can be converted into indexed matrix (e.g. Xarray
-object to perform statistical processing) or into several formats (e.g. json, csv, bytes).
+The Ilist Object deal with the structure of data and not their values. 
+Many properties are linked to this structure. They allow for example to transform this data into indexed matrices of different dimensions (e.g. Xarray
+object to perform statistical processing) or to store them in formats without data duplication (e.g. json, bytes).
+
 
 ---
 # Index properties
