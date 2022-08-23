@@ -1,4 +1,4 @@
-Welcome to the Environnemental-Sensing wiki!
-
-The concept of 'indexed list' is describe in [this page](https://github.com/loco-philippe/Environnemental-Sensing/wiki/Indexed-list).
+This Wiki describe the principles and concepts used in the ES project:
+- [indexed list](https://github.com/loco-philippe/Environnemental-Sensing/wiki/Indexed-list)
+- Observation
 
