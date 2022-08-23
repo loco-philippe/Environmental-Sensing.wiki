@@ -1,3 +1,5 @@
+*This presentation is also available as [slides](https://github.com/loco-philippe/Environmental-Sensing/blob/main/documentation/Ilist_principles.pdf)*
+
 # What is the Ilist Object ?
 
 The Ilist Object (Indexed List) is a combination of a list of values (indexed values) 
